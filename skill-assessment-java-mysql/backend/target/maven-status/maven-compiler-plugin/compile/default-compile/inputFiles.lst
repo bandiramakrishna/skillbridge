@@ -1,0 +1,17 @@
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\config\DataSeeder.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\config\SecurityConfig.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\controller\AssessmentController.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\controller\AuthController.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\controller\CourseController.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\dto\ApiDtos.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\dto\AuthDtos.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\model\AppUser.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\model\AssessmentAttempt.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\model\Course.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\model\Question.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\repository\AttemptRepository.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\repository\CourseRepository.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\repository\QuestionRepository.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\repository\UserRepository.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\service\CurrentUserService.java
+C:\Users\sohit\Downloads\skill-assessment-java-mysql-project\skill-assessment-java-mysql\backend\src\main\java\com\skillbridge\SkillAssessmentApplication.java

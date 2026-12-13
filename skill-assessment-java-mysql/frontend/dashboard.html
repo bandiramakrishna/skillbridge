@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SkillBridge</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="dashboard.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <a class="brand" href="index.html">
+            <span class="logo">S</span> SkillBridge
+        </a>
+        <div>
+            <span id="userBranch" class="pill"></span>
+            <button id="logout" class="plain">Log out</button>
+        </div>
+    </nav>
+
+    <main class="content">
+        <section class="welcome">
+            <span class="eyebrow">YOUR LEARNING SPACE</span>
+            <h1 id="welcome">Welcome back!</h1>
+            <p>Choose a course and start your skill assessment.</p>
+        </section>
+
+        <div class="sectionhead">
+            <div>
+                <span class="eyebrow">YOUR CURRICULUM</span>
+                <h2>Courses for your branch</h2>
+            </div>
+        </div>
+
+        <div id="courses" class="cards"></div>
+
+        <div class="sectionhead">
+            <div>
+                <span class="eyebrow">YOUR ACTIVITY</span>
+                <h2>Recent assessments</h2>
+            </div>
+        </div>
+
+        <div id="history" class="history">Loading history...</div>
+        <p id="message" class="message"></p>
+    </main>
+</body>
+</html>

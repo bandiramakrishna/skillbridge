@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SkillBridge</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body class="auth">
+    <a class="brand" href="index.html">
+        <span class="logo">S</span> SkillBridge
+    </a>
+    <main class="authbox">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h1>Log in to SkillBridge.</h1>
+        <p>Continue your learning and assessments.</p>
+        <form id="loginForm">
+            <label>Email
+                <input id="email" type="email" required placeholder="you@example.com">
+            </label>
+            <label>Password
+                <input id="password" type="password" required placeholder="Your password">
+            </label>
+            <button class="btn full">Log in →</button>
+            <p id="message" class="message"></p>
+        </form>
+        <p class="switch">New user? <a href="signup.html">Create an account</a></p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment | SkillBridge</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="assessment.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <a class="brand" href="dashboard.html">
+            <span class="logo">S</span> SkillBridge
+        </a>
+        <a class="plain" href="dashboard.html">← Dashboard</a>
+    </nav>
+
+    <main class="content narrow">
+        <span class="eyebrow">SKILL CHECK</span>
+        <h1 id="courseTitle">Assessment</h1>
+        <p>Choose one answer for each question. Your answers will be evaluated by the Java backend.</p>
+        <form id="assessmentForm">
+            <div id="questions"></div>
+            <button class="btn big">Submit assessment →</button>
+            <p id="message" class="message"></p>
+        </form>
+    </main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up | SkillBridge</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body class="auth">
+    <a class="brand" href="index.html">
+        <span class="logo">S</span> SkillBridge
+    </a>
+    <main class="authbox">
+        <span class="eyebrow">CREATE YOUR PROFILE</span>
+        <h1>Start your learning journey.</h1>
+        <p>Register and select your engineering branch.</p>
+        <form id="signupForm">
+            <label>Full name
+                <input id="fullName" required placeholder="Your full name">
+            </label>
+            <label>Email
+                <input id="email" type="email" required placeholder="you@example.com">
+            </label>
+            <label>Password
+                <input id="password" type="password" minlength="6" required placeholder="At least 6 characters">
+            </label>
+            <label>Engineering branch
+                <select id="branch" required>
+                    <option value="">Choose branch</option>
+                    <option value="CSE">CSE — Computer Science and Engineering</option>
+                    <option value="CSM">CSM — AI and Machine Learning</option>
+                    <option value="CSD">CSD — Computer Science and Design</option>
+                </select>
+            </label>
+            <button class="btn full">Create account →</button>
+            <p id="message" class="message"></p>
+        </form>
+        <p class="switch">Already registered? <a href="login.html">Log in</a></p>
+    </main>
+</body>
+</html>
